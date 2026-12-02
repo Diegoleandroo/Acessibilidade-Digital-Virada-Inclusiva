@@ -1,0 +1,9 @@
+node_modules/
+data/registros.json
+# Piper: ambiente Python, vozes (60+ MB) e áudios gerados. Recrie com: npm run piper && npm run audios
+ferramentas/
+data/audio/
+# Configuração local do Claude Code e cache do Python
+.claude/
+__pycache__/
+*.pyc

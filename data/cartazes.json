@@ -1,0 +1,21 @@
+{
+  "acessibilidade": {
+    "titulo": "O que é acessibilidade digital?",
+    "definicao": "É fazer sites, aplicativos e documentos que todas as pessoas conseguem usar, com ou sem deficiência.",
+    "dado": "18,6 milhões de brasileiros têm alguma deficiência (IBGE, PNAD 2022).",
+    "lei": "A Lei Brasileira de Inclusão (13.146/2015) exige sites acessíveis.",
+    "principios": [
+      { "nome": "Perceptível", "icone": "👀", "texto": "Dá para ver, ouvir ou sentir: imagens com descrição, vídeos com legenda." },
+      { "nome": "Operável", "icone": "⌨️", "texto": "Dá para usar sem mouse, com teclado, voz ou toque, e sem pressa." },
+      { "nome": "Compreensível", "icone": "💡", "texto": "Linguagem simples e telas que se comportam sempre do mesmo jeito." },
+      { "nome": "Robusto", "icone": "🧩", "texto": "Funciona com leitores de tela e outros recursos de apoio." }
+    ],
+    "paraQuem": [
+      { "icone": "🧑‍🦯", "nome": "Visual" },
+      { "icone": "🧏", "nome": "Auditiva" },
+      { "icone": "🧑‍🦽", "nome": "Física" },
+      { "icone": "🧠", "nome": "Neurológica e cognitiva" }
+    ],
+    "chamada": "Venha sentir na pele: use o computador sem enxergar, ou sem ouvir."
+  }
+}

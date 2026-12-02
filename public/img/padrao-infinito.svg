@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 20" width="240" height="20">
+  <!-- Faixa decorativa: seis símbolos do infinito, um em cada cor do arco-íris -->
+  <defs>
+    <path id="inf" d="M20 10C16 4 6 3 6 10s10 6 14 0 14-7 14 0-10 6-14 0z" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <use href="#inf" x="0" stroke="#e40303"/>
+  <use href="#inf" x="40" stroke="#ff8c00"/>
+  <use href="#inf" x="80" stroke="#f5c400"/>
+  <use href="#inf" x="120" stroke="#008026"/>
+  <use href="#inf" x="160" stroke="#1e5bd8"/>
+  <use href="#inf" x="200" stroke="#8a2be2"/>
+</svg>

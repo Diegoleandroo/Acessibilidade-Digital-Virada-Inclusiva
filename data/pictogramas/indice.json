@@ -1,0 +1,150 @@
+{
+ "porta": {
+  "palavra": "porta",
+  "id": 3244
+ },
+ "cadeira-de-rodas": {
+  "palavra": "cadeira de rodas",
+  "id": 6212
+ },
+ "cego": {
+  "palavra": "cego",
+  "id": 10198
+ },
+ "surdo": {
+  "palavra": "surdo",
+  "id": 4748
+ },
+ "computador": {
+  "palavra": "computador",
+  "id": 2487
+ },
+ "pessoas": {
+  "palavra": "pessoas",
+  "id": 7117
+ },
+ "brasil": {
+  "palavra": "Brasil",
+  "id": 8044
+ },
+ "dez": {
+  "palavra": "dez",
+  "id": 7025
+ },
+ "lei": {
+  "palavra": "lei",
+  "id": 11473
+ },
+ "juiz": {
+  "palavra": "juiz",
+  "id": 11291
+ },
+ "fones-de-ouvido": {
+  "palavra": "fones de ouvido",
+  "id": 5915
+ },
+ "ouvir": {
+  "palavra": "ouvir",
+  "id": 2381
+ },
+ "teclado": {
+  "palavra": "teclado",
+  "id": 2793
+ },
+ "dedo": {
+  "palavra": "dedo",
+  "id": 3298
+ },
+ "foto": {
+  "palavra": "foto",
+  "id": 7107
+ },
+ "escrever": {
+  "palavra": "escrever",
+  "id": 2380
+ },
+ "falar": {
+  "palavra": "falar",
+  "id": 3345
+ },
+ "lingua-de-sinais": {
+  "palavra": "língua de sinais",
+  "id": 11754
+ },
+ "maos": {
+  "palavra": "mãos",
+  "id": 2928
+ },
+ "ler": {
+  "palavra": "ler",
+  "id": 2447
+ },
+ "campainha": {
+  "palavra": "campainha",
+  "id": 2592
+ },
+ "ver": {
+  "palavra": "ver",
+  "id": 2474
+ },
+ "livro": {
+  "palavra": "livro",
+  "id": 2450
+ },
+ "confuso": {
+  "palavra": "confuso",
+  "id": 2352
+ },
+ "atencao": {
+  "palavra": "atenção",
+  "id": 24863
+ },
+ "um": {
+  "palavra": "um",
+  "id": 2627
+ },
+ "calma": {
+  "palavra": "calma",
+  "id": 31310
+ },
+ "silencio": {
+  "palavra": "silêncio",
+  "id": 5936
+ },
+ "luz": {
+  "palavra": "luz",
+  "id": 8619
+ },
+ "professora": {
+  "palavra": "professora",
+  "id": 2456
+ },
+ "tocar": {
+  "palavra": "tocar",
+  "id": 3293
+ },
+ "ouvido": {
+  "palavra": "ouvido",
+  "id": 39498
+ },
+ "perigo": {
+  "palavra": "perigo",
+  "id": 25315
+ },
+ "escada": {
+  "palavra": "escada",
+  "id": 2379
+ },
+ "filme": {
+  "palavra": "filme",
+  "id": 9183
+ },
+ "correto": {
+  "palavra": "correto",
+  "id": 21381
+ },
+ "clicar": {
+  "palavra": "clicar",
+  "id": 9860
+ }
+}

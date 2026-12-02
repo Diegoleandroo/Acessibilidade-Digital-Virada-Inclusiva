@@ -1,0 +1,15 @@
+[
+  { "nome": "NVDA", "icone": "🔊", "categoria": "visual", "paraQuem": "Pessoas cegas", "oQueFaz": "Leitor de tela gratuito que fala tudo o que aparece no computador.", "plataformas": "Windows" },
+  { "nome": "TalkBack", "icone": "📱", "categoria": "visual", "paraQuem": "Pessoas cegas", "oQueFaz": "Leitor de tela que já vem no Android.", "plataformas": "Android" },
+  { "nome": "VoiceOver", "icone": "🍎", "categoria": "visual", "paraQuem": "Pessoas cegas", "oQueFaz": "Leitor de tela que já vem no iPhone, iPad e Mac.", "plataformas": "iOS e macOS" },
+  { "nome": "Be My Eyes", "icone": "👁️", "categoria": "visual", "paraQuem": "Pessoas cegas e com baixa visão", "oQueFaz": "Liga por vídeo para um voluntário ou usa IA para descrever o que a câmera vê.", "plataformas": "Android e iOS" },
+  { "nome": "Lookout", "icone": "📷", "categoria": "visual", "paraQuem": "Pessoas cegas e com baixa visão", "oQueFaz": "Lê textos, reconhece objetos e notas de dinheiro pela câmera.", "plataformas": "Android" },
+  { "nome": "Seeing AI", "icone": "🤖", "categoria": "visual", "paraQuem": "Pessoas cegas e com baixa visão", "oQueFaz": "Narra o ambiente, lê documentos e descreve fotos.", "plataformas": "Android e iOS" },
+  { "nome": "VLibras", "icone": "🤟", "categoria": "auditiva", "paraQuem": "Pessoas surdas", "oQueFaz": "Traduz textos e sites do português para Libras com um avatar 3D.", "plataformas": "Web, Android e iOS" },
+  { "nome": "Hand Talk", "icone": "👋", "categoria": "auditiva", "paraQuem": "Pessoas surdas", "oQueFaz": "Tradutor de português para Libras com os avatares Hugo e Maya.", "plataformas": "Android e iOS" },
+  { "nome": "Transcrição Instantânea", "icone": "💬", "categoria": "auditiva", "paraQuem": "Pessoas surdas e com perda auditiva", "oQueFaz": "Transforma em legenda, na hora, tudo o que é falado perto do celular.", "plataformas": "Android" },
+  { "nome": "Acesso por Voz", "icone": "🎙️", "categoria": "motora", "paraQuem": "Pessoas com deficiência física", "oQueFaz": "Controla o celular inteiro só com comandos de voz.", "plataformas": "Android" },
+  { "nome": "Acesso com interruptor", "icone": "🔘", "categoria": "motora", "paraQuem": "Pessoas com pouco movimento", "oQueFaz": "Usa o celular com um ou dois botões, chamados acionadores.", "plataformas": "Android (iOS: Controle Assistivo)" },
+  { "nome": "Leitor Imersivo", "icone": "📖", "categoria": "cognitiva", "paraQuem": "Pessoas com dislexia e TDAH", "oQueFaz": "Lê o texto em voz alta, aumenta o espaçamento e foca uma linha por vez.", "plataformas": "Microsoft Edge, Word e OneNote" },
+  { "nome": "Livox", "icone": "🗨️", "categoria": "cognitiva", "paraQuem": "Pessoas que não falam (autismo, paralisia cerebral)", "oQueFaz": "Comunicação alternativa com figuras que viram voz. Criado no Brasil.", "plataformas": "Android" }
+]

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Na Pele · estudos acessíveis</title>
+  <meta name="description" content="Plataforma de estudos que se molda a cada aluno, com experiências para sentir na pele como é usar o computador com uma deficiência.">
+  <link rel="icon" href="/img/infinito.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <a class="marca" href="#/" aria-label="Na Pele, início"><img class="marca-simbolo" src="/img/infinito.svg" alt=""> <span>na <mark>pele</mark></span></a>
+    <nav class="nav" aria-label="Principal" id="nav"></nav>
+    <div class="barra-a11y" role="toolbar" aria-label="Ajustes rápidos de acessibilidade">
+      <button type="button" class="btn-ico" data-rapido="menor" aria-label="Diminuir texto">A−</button>
+      <button type="button" class="btn-ico" data-rapido="maior" aria-label="Aumentar texto">A+</button>
+      <button type="button" class="btn-ico" data-rapido="contraste" aria-pressed="false" aria-label="Alto contraste">◐</button>
+      <button type="button" class="btn-ico" data-rapido="tema" aria-pressed="false" aria-label="Tema escuro">☾</button>
+      <button type="button" class="btn-ico" data-rapido="voz" aria-pressed="false" aria-label="Voz guia: lê em voz alta o que estiver em foco">🔊</button>
+      <button type="button" class="btn-ico" data-rapido="libras" aria-pressed="false" aria-label="Tradutor de Libras (VLibras)">🤟</button>
+    </div>
+    <div class="usuario" id="usuario"></div>
+  </header>
+
+  <main id="conteudo" tabindex="-1"></main>
+
+  <footer class="rodape">
+    <p>Pictogramas: Sergio Palao. Origem: <a href="https://arasaac.org" rel="noopener">ARASAAC</a>. Licença CC BY-NC-SA. Propriedade: Governo de Aragão (Espanha).
+      Tradução em Libras: <a href="https://www.gov.br/governodigital/pt-br/vlibras" rel="noopener">VLibras</a>, Governo Federal.</p>
+  </footer>
+
+  <!-- Avisos para leitores de tela e para a voz guia -->
+  <div id="anunciar" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
+  <!-- Avisos visuais (substituem sons para quem não ouve) -->
+  <!-- Só visual: o texto já é anunciado pelo #anunciar (evita leitura dupla) -->
+  <div id="avisos" class="avisos" aria-hidden="true"></div>
+  <!-- Régua de leitura e anel do clique por permanência -->
+  <div id="regua" class="regua" hidden></div>
+  <div id="anel" class="anel" hidden></div>
+
+  <!-- Filtros que simulam daltonismo -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="protanopia"><feColorMatrix type="matrix" values="0.567 0.433 0 0 0  0.558 0.442 0 0 0  0 0.242 0.758 0 0  0 0 0 1 0"/></filter>
+    <filter id="deuteranopia"><feColorMatrix type="matrix" values="0.625 0.375 0 0 0  0.7 0.3 0 0 0  0 0.3 0.7 0 0  0 0 0 1 0"/></filter>
+    <filter id="tritanopia"><feColorMatrix type="matrix" values="0.95 0.05 0 0 0  0 0.433 0.567 0 0  0 0.475 0.525 0 0  0 0 0 1 0"/></filter>
+    <filter id="acromatopsia"><feColorMatrix type="matrix" values="0.299 0.587 0.114 0 0  0.299 0.587 0.114 0 0  0.299 0.587 0.114 0 0  0 0 0 1 0"/></filter>
+  </svg>
+
+  <noscript><p style="padding:24px">Ative o JavaScript para usar o Na Pele.</p></noscript>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

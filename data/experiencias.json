@@ -1,0 +1,129 @@
+[
+  {
+    "id": "sem-enxergar",
+    "titulo": "Sem enxergar",
+    "sentido": "Visão",
+    "icone": "🕶️",
+    "duracao": "3 min",
+    "usaFone": true,
+    "resumo": "A tela apaga. Você completa uma missão só ouvindo, usando o teclado.",
+    "instrucoes": [
+      "Coloque o fone de ouvido.",
+      "A tela vai ficar preta e o mouse não vai funcionar.",
+      "Use Tab para andar, Shift + Tab para voltar, Espaço para marcar e Enter para apertar.",
+      "Se precisar parar, aperte Esc.",
+      "Se o leitor de tela NVDA estiver aberto, feche-o: o site já fala sozinho e as duas vozes vão se atropelar."
+    ],
+    "oQueAjuda": [
+      "Leitor de tela (NVDA, TalkBack, VoiceOver).",
+      "Sites que funcionam inteiros pelo teclado.",
+      "Botões e campos com nomes claros.",
+      "Imagens com descrição (#PraCegoVer)."
+    ],
+    "categoriaApps": "visual"
+  },
+  {
+    "id": "sem-ouvir",
+    "titulo": "Sem ouvir",
+    "sentido": "Audição",
+    "icone": "🔇",
+    "duracao": "2 min",
+    "usaFone": false,
+    "resumo": "A professora dá uma instrução, mas não tem som. Depois, você só pode ler imagens.",
+    "instrucoes": [
+      "Uma videoaula vai começar sem som e sem legenda.",
+      "Tente adivinhar o que a professora pediu.",
+      "Depois, a mesma tarefa aparece só com imagens (pictogramas)."
+    ],
+    "oQueAjuda": [
+      "Legendas em todos os vídeos.",
+      "Janela de Libras e apps como VLibras e Hand Talk.",
+      "Pictogramas e avisos visuais no lugar de sons.",
+      "Transcrição de áudios e aulas."
+    ],
+    "categoriaApps": "auditiva"
+  },
+  {
+    "id": "baixa-visao",
+    "titulo": "Enxergando pouco",
+    "sentido": "Visão",
+    "icone": "👓",
+    "duracao": "2 min",
+    "usaFone": false,
+    "resumo": "A tela fica embaçada e sem contraste. Tente ler um recado importante.",
+    "instrucoes": [
+      "Leia o recado na tela embaçada e responda à pergunta.",
+      "Use o controle para deixar a visão pior ou melhor.",
+      "Depois, ligue os ajustes de acessibilidade e compare."
+    ],
+    "oQueAjuda": [
+      "Texto grande e zoom (Ctrl + no computador).",
+      "Alto contraste.",
+      "Lupa do celular.",
+      "Leitura em voz alta."
+    ],
+    "categoriaApps": "visual"
+  },
+  {
+    "id": "cores",
+    "titulo": "Cores confusas",
+    "sentido": "Visão",
+    "icone": "🎨",
+    "duracao": "2 min",
+    "usaFone": false,
+    "resumo": "Veja como uma pessoa daltônica enxerga um quadro de notas feito só com cores.",
+    "instrucoes": [
+      "Escolha um tipo de daltonismo.",
+      "Descubra quem foi reprovado olhando só as cores.",
+      "Depois, veja a versão com ícones e texto."
+    ],
+    "oQueAjuda": [
+      "Nunca usar só a cor para passar uma informação.",
+      "Ícones, padrões e texto junto das cores.",
+      "Bom contraste entre texto e fundo."
+    ],
+    "categoriaApps": "visual"
+  },
+  {
+    "id": "maos",
+    "titulo": "Mãos que tremem",
+    "sentido": "Movimento",
+    "icone": "✋",
+    "duracao": "2 min",
+    "usaFone": false,
+    "resumo": "O ponteiro treme sozinho. Tente acertar botões pequenos e depois botões grandes.",
+    "instrucoes": [
+      "Acerte os alvos que aparecem na área de teste.",
+      "O ponteiro vai tremer como o de uma pessoa com tremor nas mãos.",
+      "Primeiro com alvos pequenos, depois com alvos grandes."
+    ],
+    "oQueAjuda": [
+      "Botões grandes e bem espaçados.",
+      "Controle por voz (Acesso por Voz).",
+      "Acesso com interruptor e acionadores.",
+      "Clique por permanência: parar o ponteiro em cima já clica."
+    ],
+    "categoriaApps": "motora"
+  },
+  {
+    "id": "letras",
+    "titulo": "Letras que dançam",
+    "sentido": "Leitura",
+    "icone": "🔀",
+    "duracao": "2 min",
+    "usaFone": false,
+    "resumo": "Leia um texto em que as letras trocam de lugar, como algumas pessoas com dislexia descrevem.",
+    "instrucoes": [
+      "Leia o texto e responda à pergunta.",
+      "As letras vão se mexer enquanto você lê.",
+      "Depois, ligue as ajudas de leitura."
+    ],
+    "oQueAjuda": [
+      "Ouvir o texto (Leitor Imersivo).",
+      "Letras maiores e mais espaço entre palavras e linhas.",
+      "Régua de leitura.",
+      "Linguagem simples e frases curtas."
+    ],
+    "categoriaApps": "cognitiva"
+  }
+]

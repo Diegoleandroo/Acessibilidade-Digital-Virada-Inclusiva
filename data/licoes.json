@@ -1,0 +1,348 @@
+[
+  {
+    "id": "o-que-e-acessibilidade",
+    "titulo": "O que é acessibilidade digital",
+    "resumo": "Por que um site, um app ou um jogo precisam funcionar para todo mundo.",
+    "icone": "🌐",
+    "duracao": "5 min",
+    "recomendadaPara": [
+      "nenhuma"
+    ],
+    "partes": [
+      {
+        "titulo": "Uma porta para todos",
+        "texto": [
+          "Acessibilidade digital é fazer sites, aplicativos e documentos que qualquer pessoa consegue usar: quem não enxerga, quem não ouve, quem não mexe as mãos, quem tem dislexia, TDAH ou autismo.",
+          "Pense numa rampa na entrada da escola. Ela ajuda quem usa cadeira de rodas, mas também quem empurra um carrinho ou está com o pé machucado. Na internet é igual: o que ajuda uma pessoa costuma ajudar muitas."
+        ],
+        "simples": "Acessibilidade digital é fazer o computador e o celular funcionarem para todas as pessoas. Uma rampa ajuda muita gente. Na internet também.",
+        "figura": {
+          "emoji": "🚪 ♿ 🧑‍🦯 🧏 💻",
+          "descricao": "Uma porta aberta e, ao lado, um cadeirante, uma pessoa cega com bengala, uma pessoa surda e um computador."
+        },
+        "pictogramas": [
+          "porta",
+          "cadeira de rodas",
+          "cego",
+          "surdo",
+          "computador"
+        ]
+      },
+      {
+        "titulo": "Quantas pessoas isso envolve",
+        "texto": [
+          "No Brasil, cerca de 18,6 milhões de pessoas com 2 anos ou mais têm alguma deficiência, segundo o IBGE (PNAD 2022). É quase uma em cada dez pessoas.",
+          "Além delas, todo mundo passa por limitações temporárias: o braço quebrado, a tela no sol forte, o vídeo sem fone no ônibus."
+        ],
+        "simples": "Quase 1 em cada 10 brasileiros tem alguma deficiência. E todo mundo, um dia, tem alguma dificuldade, como um braço quebrado.",
+        "figura": {
+          "emoji": "👥 👥 👥 👥 👥 👥 👥 👥 👥 🧑‍🦽",
+          "descricao": "Dez grupos de pessoas lado a lado; um deles é uma pessoa em cadeira de rodas, representando uma em cada dez."
+        },
+        "pictogramas": [
+          "pessoas",
+          "Brasil",
+          "dez"
+        ]
+      },
+      {
+        "titulo": "É lei",
+        "texto": [
+          "A Lei Brasileira de Inclusão (Lei 13.146, de 2015) diz que sites de empresas e do governo precisam ser acessíveis.",
+          "No mundo inteiro, quem cria sites segue as WCAG: um guia com quatro princípios. O conteúdo tem que ser perceptível, operável, compreensível e robusto."
+        ],
+        "simples": "Existe uma lei no Brasil que obriga os sites a serem acessíveis. E existe um guia mundial chamado WCAG.",
+        "figura": {
+          "emoji": "⚖️ 📜 ✅",
+          "descricao": "Uma balança da justiça, um documento de lei e um sinal de confirmado."
+        },
+        "pictogramas": [
+          "lei",
+          "juiz",
+          "correto"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "pergunta": "Acessibilidade digital ajuda:",
+        "opcoes": [
+          "Só pessoas cegas",
+          "Só pessoas com deficiência",
+          "Todas as pessoas, com ou sem deficiência"
+        ],
+        "correta": 2,
+        "explicacao": "Assim como a rampa, o que é acessível ajuda muita gente."
+      },
+      {
+        "pergunta": "Qual lei brasileira fala de sites acessíveis?",
+        "opcoes": [
+          "Lei Brasileira de Inclusão",
+          "Código de Trânsito",
+          "Lei do Inquilinato"
+        ],
+        "correta": 0,
+        "explicacao": "A Lei 13.146/2015, a Lei Brasileira de Inclusão."
+      }
+    ]
+  },
+  {
+    "id": "leitores-de-tela",
+    "titulo": "Como uma pessoa cega usa o computador",
+    "resumo": "Leitores de tela, teclado e por que a descrição de imagens importa.",
+    "icone": "🔊",
+    "duracao": "6 min",
+    "recomendadaPara": [
+      "cegueira",
+      "baixa-visao"
+    ],
+    "partes": [
+      {
+        "titulo": "O leitor de tela",
+        "texto": [
+          "Um leitor de tela é um programa que fala em voz alta tudo o que aparece na tela: textos, botões, links e campos de formulário.",
+          "No Windows, o mais usado é o NVDA, que é gratuito. No celular, existem o TalkBack (Android) e o VoiceOver (iPhone)."
+        ],
+        "simples": "O leitor de tela é um programa que lê a tela em voz alta. Exemplos: NVDA, TalkBack e VoiceOver.",
+        "figura": {
+          "emoji": "💻 ➡️ 🔊 ➡️ 🎧",
+          "descricao": "Um computador, uma seta, um alto-falante, outra seta e um fone de ouvido: o texto da tela vira som."
+        },
+        "pictogramas": [
+          "computador",
+          "fones de ouvido",
+          "ouvir"
+        ]
+      },
+      {
+        "titulo": "Tudo pelo teclado",
+        "texto": [
+          "Quem não enxerga não usa o mouse. A tecla Tab pula de um botão para o outro, o Enter aperta botões e links, e a barra de espaço marca caixas de seleção.",
+          "Por isso, um site acessível precisa funcionar inteirinho só com o teclado."
+        ],
+        "simples": "Pessoas cegas usam o teclado. Tab anda, Enter aperta, Espaço marca.",
+        "figura": {
+          "emoji": "⌨️ Tab → Enter ↵ Espaço ␣",
+          "descricao": "Um teclado com as teclas Tab, Enter e Espaço em destaque."
+        },
+        "pictogramas": [
+          "teclado",
+          "dedo",
+          "clicar"
+        ]
+      },
+      {
+        "titulo": "Imagens precisam de descrição",
+        "texto": [
+          "O leitor de tela não consegue ver uma foto. Se ninguém escreveu uma descrição, ele só diz \"imagem\".",
+          "Por isso usamos o texto alternativo e a hashtag #PraCegoVer nas redes sociais: uma frase que conta o que aparece na imagem."
+        ],
+        "simples": "O leitor de tela não vê fotos. Precisamos escrever o que tem na imagem. Use #PraCegoVer.",
+        "figura": {
+          "emoji": "🖼️ + ✍️ = 🗣️",
+          "descricao": "Uma imagem mais um lápis escrevendo é igual a uma boca falando: a descrição faz a imagem ser lida."
+        },
+        "pictogramas": [
+          "foto",
+          "escrever",
+          "falar"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "pergunta": "Qual tecla pula de um botão para o próximo?",
+        "opcoes": [
+          "Esc",
+          "Tab",
+          "Shift"
+        ],
+        "correta": 1,
+        "explicacao": "Tab avança, Shift + Tab volta."
+      },
+      {
+        "pergunta": "O que o leitor de tela fala quando a imagem não tem descrição?",
+        "opcoes": [
+          "Descreve a imagem sozinho",
+          "Apenas \"imagem\"",
+          "Lê as cores"
+        ],
+        "correta": 1,
+        "explicacao": "Sem texto alternativo, a imagem fica muda."
+      }
+    ]
+  },
+  {
+    "id": "libras-e-legendas",
+    "titulo": "Libras, legendas e avisos visuais",
+    "resumo": "Como a pessoa surda acessa vídeos, aulas e alertas.",
+    "icone": "🤟",
+    "duracao": "5 min",
+    "recomendadaPara": [
+      "surdez"
+    ],
+    "partes": [
+      {
+        "titulo": "Libras é uma língua",
+        "texto": [
+          "A Língua Brasileira de Sinais (Libras) é reconhecida por lei desde 2002. Ela tem gramática própria e não é o português feito com as mãos.",
+          "Para muitas pessoas surdas, a Libras é a primeira língua e o português escrito é a segunda."
+        ],
+        "simples": "Libras é uma língua de verdade, com regras próprias. Para muitos surdos, é a primeira língua.",
+        "figura": {
+          "emoji": "🤟 👋 ✋ 🤲",
+          "descricao": "Mãos fazendo diferentes sinais."
+        },
+        "pictogramas": [
+          "língua de sinais",
+          "mãos",
+          "surdo"
+        ]
+      },
+      {
+        "titulo": "Legendas e transcrições",
+        "texto": [
+          "Todo vídeo precisa de legenda. Ela também ajuda quem está num lugar barulhento, como o pátio da escola.",
+          "Áudios e podcasts precisam de transcrição: o texto completo do que foi falado."
+        ],
+        "simples": "Vídeos precisam de legenda. Áudios precisam do texto escrito.",
+        "figura": {
+          "emoji": "🎬 💬 📝",
+          "descricao": "Uma claquete de vídeo, um balão de fala e um bloco de anotações."
+        },
+        "pictogramas": [
+          "filme",
+          "ler",
+          "ouvido"
+        ]
+      },
+      {
+        "titulo": "Avisos que se veem",
+        "texto": [
+          "Um som de erro não serve para quem não ouve. Bons sistemas mostram o aviso na tela, com ícone, cor e texto.",
+          "Apps como VLibras e Hand Talk traduzem textos para Libras com um avatar animado."
+        ],
+        "simples": "Avisos devem aparecer na tela, não só com som. VLibras e Hand Talk traduzem para Libras.",
+        "figura": {
+          "emoji": "🔔 ➡️ ⚠️ 👀",
+          "descricao": "Um sino vira um aviso na tela, que é visto pelos olhos."
+        },
+        "pictogramas": [
+          "campainha",
+          "ver",
+          "perigo"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "pergunta": "Libras é:",
+        "opcoes": [
+          "O português com gestos",
+          "Uma língua com gramática própria",
+          "Mímica"
+        ],
+        "correta": 1,
+        "explicacao": "Libras é uma língua completa, reconhecida pela Lei 10.436/2002."
+      },
+      {
+        "pergunta": "Para um podcast ser acessível a uma pessoa surda, ele precisa de:",
+        "opcoes": [
+          "Volume mais alto",
+          "Transcrição",
+          "Música de fundo"
+        ],
+        "correta": 1,
+        "explicacao": "A transcrição transforma o áudio em texto."
+      }
+    ]
+  },
+  {
+    "id": "jeitos-de-aprender",
+    "titulo": "Cada cérebro aprende de um jeito",
+    "resumo": "Dislexia, TDAH, autismo e como a tela pode ajudar a estudar.",
+    "icone": "🧠",
+    "duracao": "6 min",
+    "recomendadaPara": [
+      "dislexia",
+      "tdah",
+      "autismo",
+      "epilepsia"
+    ],
+    "partes": [
+      {
+        "titulo": "Dislexia",
+        "texto": [
+          "Na dislexia, a pessoa tem dificuldade para ligar letras e sons. Ler cansa mais, e as letras podem parecer trocar de lugar.",
+          "Ajuda muito: letras maiores e espaçadas, linhas curtas, uma régua de leitura e a opção de ouvir o texto."
+        ],
+        "simples": "Dislexia deixa a leitura difícil. Letra grande, espaço e ouvir o texto ajudam.",
+        "figura": {
+          "emoji": "📖 🔤 🔀 🎧",
+          "descricao": "Um livro aberto, letras embaralhadas e um fone de ouvido."
+        },
+        "pictogramas": [
+          "ler",
+          "livro",
+          "confuso"
+        ]
+      },
+      {
+        "titulo": "TDAH",
+        "texto": [
+          "No TDAH, manter a atenção numa tarefa longa é mais difícil. Telas cheias de coisas piscando atrapalham ainda mais.",
+          "Ajuda: mostrar uma coisa por vez, dividir em passos curtos e mostrar o progresso."
+        ],
+        "simples": "No TDAH é difícil manter a atenção. Uma coisa por vez ajuda.",
+        "figura": {
+          "emoji": "🎯 1️⃣ 2️⃣ 3️⃣",
+          "descricao": "Um alvo e os números um, dois e três: uma tarefa dividida em passos."
+        },
+        "pictogramas": [
+          "atenção",
+          "um",
+          "escada"
+        ]
+      },
+      {
+        "titulo": "Autismo e sensibilidade",
+        "texto": [
+          "Muitas pessoas autistas sentem sons, cores e movimentos com mais intensidade. Uma tela calma, previsível e sem surpresas deixa o estudo mais confortável.",
+          "Para pessoas com epilepsia fotossensível, luzes piscando rápido podem causar crises. Nada deve piscar mais de três vezes por segundo."
+        ],
+        "simples": "Telas calmas, sem nada piscando, são melhores para muita gente.",
+        "figura": {
+          "emoji": "🌿 🔇 🚫⚡",
+          "descricao": "Uma folha calma, um alto-falante desligado e um raio proibido: sem luzes piscando."
+        },
+        "pictogramas": [
+          "calma",
+          "silêncio",
+          "luz"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "pergunta": "O que ajuda uma pessoa com dislexia a estudar?",
+        "opcoes": [
+          "Texto bem pequeno e junto",
+          "Ouvir o texto e letras espaçadas",
+          "Ler mais rápido"
+        ],
+        "correta": 1,
+        "explicacao": "Espaço, tamanho e áudio tornam a leitura menos cansativa."
+      },
+      {
+        "pergunta": "Quantas vezes por segundo algo pode piscar, no máximo?",
+        "opcoes": [
+          "Três",
+          "Dez",
+          "Quantas quiser"
+        ],
+        "correta": 0,
+        "explicacao": "A regra das WCAG é no máximo três piscadas por segundo."
+      }
+    ]
+  }
+]
